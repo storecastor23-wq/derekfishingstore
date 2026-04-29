@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Derek Fishing Store</title>
+    <style>
+        body { 
+            font-family: Arial; 
+            text-align: center; 
+        }
+        header { 
+            background-color: #004466; 
+            color: white; 
+            padding: 10px; 
+        }
+        .producto { 
+            border: 2px solid black; 
+            display: inline-block; 
+            width: 200px; 
+            margin: 10px; 
+            padding: 10px; 
+        }
+        img { 
+            width: 180px; 
+            height: 150px; 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Derek Fishing Store</h1>
+        <p>Los mejores artículos de pesca</p>
+    </header>
+
+    <h2>Nuestros Productos</h2>
+    
+ 
+    <div class="producto">
+        <img src="https://krakentiendacr.com/cdn/shop/files/Imagen_de_WhatsApp_2025-10-02_a_las_11.13.54_c3b5706d.jpg?v=1759425287">
+        <h3>Señuelo Grillo</h3>
+        <p>Simula un insecto real, ideal para ríos.</p>
+        <p>Precio: ₡2500</p>
+        <button onclick="comprar('Señuelo Grillo')">COMPRAR</button>
+    </div>
+
+ 
+    <div class="producto">
+        <img src="https://tse1.explicit.bing.net/th/id/OIP.IeLuTTGArFm6OMZGOmLmNQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Señuelo Cuchara</h3>
+        <p>Efectivo por su brillo en el agua.</p>
+        <p>Precio: ₡1500</p>
+        <button onclick="comprar('Señuelo Cuchara')">COMPRAR</button>
+    </div>
+
+    <div class="producto">
+        <img src="https://krakentiendacr.com/cdn/shop/files/94c23d709c912ddc49cccf8a3f33dd74.jpg?height=864&v=1743184535">
+        <h3>Carrete Pro</h3>
+        <p>Carrete de alta calidad para pescadores.</p>
+        <p>Precio: ₡34000</p>
+        <button onclick="comprar('Carrete Pro')">COMPRAR</button>
+    </div>
+
+  
+    <div class="producto">
+        <img src="https://krakentiendacr.com/cdn/shop/files/VARA-RIVER-POWER-RP-C651M-codigo-005864.jpg?height=864&v=1741896454">
+        <h3>Caña River</h3>
+        <p>Caña resistente para pesca pesada.</p>
+        <p>Precio: ₡35000</p>
+        <button onclick="comprar('Caña River')">COMPRAR</button>
+    </div>
+
+    <footer style="margin-top: 40px;">
+        <p>Ubicados en Cañas, Guanacaste</p>
+        <p>Contacto: 7209-8965</p>
+    </footer>
+
+    <script>
+
+        function comprar(producto) {
+            var nombre = prompt("¿Cómo se llama usted?");
+            var tel = prompt("¿A qué número lo llamamos?");
+            var cantidad = prompt("¿Cuántos quiere llevar?");
+
+            alert("Gracias " + nombre + ". Pedido de " + cantidad + " " + producto + ". Lo llamaremos al " + tel);
+        }
+    </script>
+
+</body>
+</html>
